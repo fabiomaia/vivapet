@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tv_horario_selecionado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_blue_dark"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText android:id="@+id/edt_nome_tutor" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome do Tutor" />
+    <EditText android:id="@+id/edt_telefone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Telefone" android:inputType="phone"/>
+    <EditText android:id="@+id/edt_nome_pet" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nome do Pet" />
+    <EditText android:id="@+id/edt_raca_pet" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Raça (Ex: Dachshund)" />
+    <EditText android:id="@+id/edt_motivo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Motivo do Agendamento" />
+
+    <Button
+        android:id="@+id/btn_confirmar_agendamento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirmar Agendamento"
+        android:backgroundTint="@android:color/holo_green_dark"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>

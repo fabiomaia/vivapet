@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VivaPet"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MeuPerfilActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VacinasCachorroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VacinasGatoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CarteiraVacinacaoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CadastrarDadosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BancoPetsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InserirNovoPetActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TelaMeusPetsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TelaMapaVet"
+            android:exported="false" />
+        <activity
+            android:name=".LoginCadastroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TelaAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".TelaGerUsuariosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TelaGerSistemaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TelaCampanhasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AgendaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TelaMeusAgendamentosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAL44wTZo07QCuqGIHRl-o2_FUUNR2jVCY" />
+
+    </application>
+
+</manifest>

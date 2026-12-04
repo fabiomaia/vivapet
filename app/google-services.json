@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62997405500",
+    "project_id": "vivapet-versao1",
+    "storage_bucket": "vivapet-versao1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62997405500:android:ea007a3272a47a7f66c839",
+        "android_client_info": {
+          "package_name": "com.example.vivapet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATVL1xz1A-gqJtNsntpsAX1QpEAQHRTNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

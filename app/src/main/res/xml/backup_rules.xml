@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Regras de backup (Android 11 ou anterior).
+   O banco NÃO entra no backup: as senhas estão criptografadas com uma chave do Android Keystore,
+   que não é copiada para outro aparelho. Um banco restaurado sem a chave teria senhas ilegíveis
+   e ninguém conseguiria fazer login.
+-->
+<full-backup-content>
+    <exclude domain="database" path="banco_dados.db" />
+</full-backup-content>

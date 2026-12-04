@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar Pet"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#212529"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/edtPetNome"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Nome do Pet"
+        android:inputType="textPersonName"
+        android:background="@android:drawable/editbox_background"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtPetNascimento"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+        android:focusable="false"
+        android:hint="@string/data_de_nascimento"
+        android:inputType="none"
+        android:background="@android:drawable/editbox_background"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtPetRaca"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Raça"
+        android:inputType="textAutoComplete"
+        android:background="@android:drawable/editbox_background"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Espécie:"
+        android:textStyle="bold"
+        android:textColor="#616161"
+        android:layout_marginBottom="4dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgPetEspecie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rbCachorro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cachorro"
+            android:layout_marginEnd="24dp"/>
+
+        <RadioButton
+            android:id="@+id/rbGato"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gato"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btPetConfirmar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Confirmar Alterações"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btPetExcluir"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Excluir Pet"
+        android:backgroundTint="#F44336"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btPetVoltar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Voltar"
+        android:backgroundTint="#9E9E9E"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"/>
+
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Regras de backup/transferência (Android 12+).
+   O banco é excluído porque a chave do Android Keystore que criptografa as senhas não é
+   transferida: em outro aparelho as senhas ficariam ilegíveis.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="banco_dados.db" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="banco_dados.db" />
+    </device-transfer>
+</data-extraction-rules>

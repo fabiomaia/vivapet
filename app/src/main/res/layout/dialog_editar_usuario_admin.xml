@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar Usuário"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#212529"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/edtDialogNome"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Nome Completo"
+        android:inputType="textPersonName"
+        android:background="@android:drawable/editbox_background"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/edtDialogEmail"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="E-mail"
+        android:inputType="textEmailAddress"
+        android:background="@android:drawable/editbox_background"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Senha oculta + botão "olho" para visualizar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtDialogSenha"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:hint="Senha"
+            android:inputType="numberPassword"
+            android:maxLength="4"
+            android:background="@android:drawable/editbox_background"
+            android:padding="12dp"/>
+
+        <ImageButton
+            android:id="@+id/btDialogVerSenha"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Mostrar senha"
+            android:src="@drawable/ic_visibility"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btDialogConfirmar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Confirmar Alterações"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btDialogExcluir"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Excluir Usuário"
+        android:backgroundTint="#F44336"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btDialogVoltar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Voltar"
+        android:backgroundTint="#9E9E9E"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"/>
+
+</LinearLayout>
